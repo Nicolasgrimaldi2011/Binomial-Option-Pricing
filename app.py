@@ -157,7 +157,7 @@ def build_tree(S0, K, sigma, r, T, N):
     dt = T / N                              # length of one step
     u = np.exp(sigma * np.sqrt(dt))         # up factor
     d = 1 / u                               # down factor
-    q = (np.exp(r * dt) - d) / (u - d)      # risk-neutral probability
+    q = (np.exp(r * dt) - d) / (u - d)      # risk-neutral proba.
 
     # 1. Stock prices, forward: stock[i][j] = price at step i after j ups
     stock = []
